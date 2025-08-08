@@ -1,0 +1,6 @@
+gspread
+gspread-formatting
+oauth2client
+PyOpenSSL
+genanki
+python-dotenv
