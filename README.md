@@ -1,5 +1,5 @@
 # Letter Pairs to Anki
-This project allows users to convert letter pair words from a Google sheet into an Anki deck to memorize the words with respect to their corresponding letter pairs.
+This project was designed to make the preparation for solving the 3x3 Rubik's cube blindfolded more approachable. It allows users to convert their letter pair words from a Google sheet into an Anki deck to memorize the words with respect to their corresponding letter pairs.
 
 Using a [templated google sheet](https://docs.google.com/spreadsheets/d/1vwlLjfaebzXQog7uCI8SlPPk0EnjjC31DwllGXnep2g/edit?usp=sharing) (credit to [JPerm](https://www.youtube.com/@JPerm)), you can use a letter scheme of your choosing.
 Simply replace the letters with the ones from your scheme.
